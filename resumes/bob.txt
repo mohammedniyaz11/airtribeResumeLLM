@@ -1,0 +1,23 @@
+# Sample Resume 3 (bob.txt)
+
+Bob Johnson
+
+Frontend Developer
+
+Experience:
+
+* 2 years of React.js development.
+* Built responsive web applications.
+* Integrated REST APIs.
+* Used Git and GitHub.
+
+Skills:
+React
+JavaScript
+HTML
+CSS
+Redux
+Git
+
+Education:
+B.Sc Computer Science

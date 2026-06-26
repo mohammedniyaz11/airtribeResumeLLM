@@ -1,0 +1,25 @@
+John Doe
+
+Backend Developer
+
+Experience:
+
+* 4 years of experience in Backend Development.
+* Developed REST APIs using Node.js and Express.js.
+* Worked extensively with MongoDB.
+* Experience with Docker and Kubernetes.
+* Built CI/CD pipelines using GitHub Actions.
+* Worked on AWS EC2 and S3.
+
+Skills:
+Node.js
+Express.js
+MongoDB
+Docker
+Kubernetes
+Git
+GitHub Actions
+AWS
+
+Education:
+B.Tech Computer Science
